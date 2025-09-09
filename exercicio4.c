@@ -4,7 +4,7 @@ int main () {
     int numeroA, numeroB; //variáveis
 
     printf("Digite o 1º número: "); //pede para o usuário digitar o número
-    scanf("%d", &numeroA); //lê o número digitado
+    scanf("%d", &numeroA); //lê e guarda o número digitado na variável
     printf("Digite o 2º número: ");
     scanf("%d", &numeroB);
 
